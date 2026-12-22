@@ -24,6 +24,7 @@ figure, h1, h2, p { margin: 0; }
 .skip:focus { top: 8px; }
 .proposal { background: #e7eeea; color: var(--muted); text-align: center; padding: 6px 12px; font-size: 11px; }
 .proposal span { margin-left: 4px; margin-right: 4px; }
+@media (max-width: 540px) { .proposal .proposal-break { display: block; font-size: 0; } }
 .site-header { display: flex; align-items: center; justify-content: space-between; gap: 20px; min-height: 76px; border-bottom: 1px solid var(--line); }
 .wordmark { display: inline-flex; align-items: baseline; font: 600 26px/1.25 var(--display); letter-spacing: .065em; }
 .header-link { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; color: var(--accent-dark); font-size: 13px; }

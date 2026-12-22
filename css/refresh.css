@@ -62,8 +62,8 @@ main:focus { outline: none; }
 .selected-actions a { display: inline-flex; align-items: center; justify-content: space-between; gap: 20px; min-height: 46px; font-size: 12px; color: #514532; }
 .selected-actions a:hover { text-decoration: underline; text-underline-offset: 5px; }
 .selected-actions .selected-demo { margin-left: auto; padding: 0 16px; background: #f5f1e9; }
-.selected-work--coffee-roastery { grid-column: 1/-1; display: grid; grid-template-columns: minmax(0,1.6fr) minmax(0,1fr); align-items: center; gap: 40px; padding-bottom: 42px; border-bottom: 1px solid #e2d9ca; }
-.selected-work--coffee-roastery .selected-copy { padding-top: 0; }
+:is(.selected-work--coffee-roastery, .selected-work--aoi-to) { grid-column: 1/-1; display: grid; grid-template-columns: minmax(0,1.6fr) minmax(0,1fr); align-items: center; gap: 40px; padding-bottom: 42px; border-bottom: 1px solid #e2d9ca; }
+:is(.selected-work--coffee-roastery, .selected-work--aoi-to) .selected-copy { padding-top: 0; }
 .other-works-heading { display: flex; align-items: baseline; gap: 22px; border-top: 1px solid #e2d9ca; margin-top: 72px; padding-top: 30px; margin-bottom: 30px; }
 .other-works-heading h3 { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 33px; font-weight: 400; letter-spacing: .02em; }
 .other-works-heading p { font-size: 12px; color: #686158; }
@@ -94,7 +94,7 @@ main:focus { outline: none; }
   .intro-portrait::after { height: 283px; }
   .intro-portrait figcaption { align-items: flex-start; flex-direction: column; gap: 0; }
   .intro-services { margin-top: 42px; }
-  .selected-work--coffee-roastery { grid-template-columns: minmax(0,1.2fr) minmax(0,1fr); gap: 26px; }
+  :is(.selected-work--coffee-roastery, .selected-work--aoi-to) { grid-template-columns: minmax(0,1.2fr) minmax(0,1fr); gap: 26px; }
   .selected-copy h3 { font-size: 24px; }
   .selected-description { font-size: 12px; }
   .portfolio-home .work-card { display: flex; flex-direction: column; padding: 16px; }
@@ -118,8 +118,8 @@ main:focus { outline: none; }
   .works-intro { display: block; padding-top: 21px; }
   .works-intro > p:last-child { margin-top: 15px; font-size: 14px; }
   .selected-grid { gap: 38px 24px; }
-  .selected-work--coffee-roastery { grid-template-columns: 1fr; gap: 0; padding-bottom: 36px; }
-  .selected-work--coffee-roastery .selected-copy { padding-top: 22px; }
+  :is(.selected-work--coffee-roastery, .selected-work--aoi-to) { grid-template-columns: 1fr; gap: 0; padding-bottom: 36px; }
+  :is(.selected-work--coffee-roastery, .selected-work--aoi-to) .selected-copy { padding-top: 22px; }
   .selected-copy h3 { font-size: 24px; }
   .selected-description { font-size: 13px; }
   .other-works-heading { margin-top: 48px; display: block; }
@@ -157,7 +157,7 @@ main:focus { outline: none; }
   .intro-services span + span::before { margin-right: 16px; }
   .selected-grid { grid-template-columns: 1fr; gap: 36px; }
   .selected-work { padding-bottom: 29px; border-bottom: 1px solid #e2d9ca; }
-  .selected-work--coffee-roastery { padding-bottom: 29px; }
+  :is(.selected-work--coffee-roastery, .selected-work--aoi-to) { padding-bottom: 29px; }
   .selected-copy { padding-top: 20px; }
   .selected-disclosure { font-size: 11px; }
   .portfolio-home .works-grid { grid-template-columns: 1fr; gap: 22px; }
